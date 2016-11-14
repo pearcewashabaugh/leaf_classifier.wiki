@@ -8,3 +8,6 @@ The current plan has three broad stages:
 2) Employ conformal welding techniques and infinite dimensional geometry, partially from [here](http://www.cis.upenn.edu/~cis610/sharon-mumford.pdf) in order to refine results. 
 
 3) Integrate with edge detection software to make an app allowing a user to take a picture of a leaf and have its corresponding tree predicted.
+
+Git Logistics:
+We'll be using the Gitflow Workflow from [https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
