@@ -15,5 +15,6 @@ We'll be using the Gitflow Workflow from [https://www.atlassian.com/git/tutorial
 Tools:
 
 -Python 3
--scikit learn
+-scikit-learn
+    -[scikit-image](http://scikit-image.org/)
 -pandas
