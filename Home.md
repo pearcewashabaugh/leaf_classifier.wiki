@@ -11,3 +11,8 @@ The current plan has three broad stages:
 
 Git Logistics:
 We'll be using the Gitflow Workflow from [https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+
+Tools:
+-Python 3
+-scikit learn
+-pandas
